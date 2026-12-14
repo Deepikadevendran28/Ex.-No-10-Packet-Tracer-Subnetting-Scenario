@@ -113,8 +113,24 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
+
+<img width="1359" height="729" alt="Screenshot 2026-12-14 233159" src="https://github.com/user-attachments/assets/0c8a3adb-7dde-429d-afd0-34563ae2fa38" />
+
+
+
+
 •	Successful pings PC ↔ PC<br>
+
+<img width="1359" height="729" alt="Screenshot 2026-12-14 233117" src="https://github.com/user-attachments/assets/26423a36-d0cb-486d-938d-c81f1e0ab74a" />
+
+<img width="1359" height="729" alt="Screenshot 2026-12-14 233043" src="https://github.com/user-attachments/assets/b2da92be-445c-431f-8b46-faa60c388659" />
+
+
+
+
 ________________________________________<br>
+
+
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.
 
